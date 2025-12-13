@@ -1,3 +1,3 @@
 # Introduction
 
-There are many ways to install softwares on your mac but I prefer doing it the `Homebrew` way. It keeps the software content better organized and manageable.
+There are many ways to install software on a Mac, but I prefer using `Homebrew`. It keeps everything better organized and easier to manage.
