@@ -33,7 +33,7 @@ These are some packages I personally use.
   </tbody>
 </table>
 
-To install these softwares, run:
+To install them, run:
 ```zsh
 brew install tree
 brew install zig
